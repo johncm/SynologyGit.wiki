@@ -35,8 +35,12 @@ However, giving access opens up a problem with File Station. Users will be able 
 
 For new repositories simply use what we used earlier:
 
-Or for a new project that was already started:
+    git init --bare demo.git
 
-git clone --bare ~/your/repo/path project.git
+Or for a new project that was already started locally:
 
-Placing them in the correct location with permissions.
+    git clone --bare ~/your/repo/path project.git
+
+Zip the directory and move it to the Synology.
+
+Placing them in the correct location any verify the permissions.
