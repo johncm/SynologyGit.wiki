@@ -97,6 +97,15 @@ I won't go into the specifics of how the UNIX systems use this file except to po
 Currently, the _Git Server_ interface alters the /etc/passwd entry for each user you have selected by changing it to (**/var/packages/Git/target/bin/git-shell**), the _git shell_:
 
     user1:x:1026:100:First User:/var/services/homes/user1:/var/packages/Git/target/bin/git-shell
+
+Now, user1 can only use the SSH connection to push and pull Git repositories and can’t shell onto the machine. If you try:
+
+    ssh user1@diskstation
+
+you’ll see a login rejection like this:  
+>fatal: Interactive git shell is not enabled.  
+hint: ~/git-shell-commands should exist and have read and execute access.  
+Connection to diskstation closed.
  
 So, let's work with our demo project and pretend that _user1_ is assisting us with the maintenance of the code. From our _tmp_ directory, type:
 
