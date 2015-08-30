@@ -11,7 +11,7 @@ There are a few assumptions they make about what one might know about their Disk
 
 ###So great, now I have Git Server installed. How do I get to it?
 Following the instructions from the Help, you will be using SSH:
->**From the Synology _Git Server_ Page:**  
+>**From the Synology _Git Server_ Help:**  
 Log into DSM using an account with administrative privileges. Go to Control Panel > Terminal and enable SSH service.
 
 ***
@@ -19,7 +19,7 @@ Log into DSM using an account with administrative privileges. Go to Control Pane
 Hold on one second there Bub, I'm going to give every user on my system the ability to log in and [run amok](https://en.wikipedia.org/wiki/Running_amok) on my nice new server that I spent all this time setting up? Full Access to my system that I carefully, painfully, configured scrutinizing each and every level of access?
 
 No, not really. Synology knew that that would create chaos.
->**From the Synology _Terminal_ Page's Notes:**
+>**From the Synology _Terminal_ Help Notes:**
 * SSH/Telnet only support logging into the system with root or admin accounts.
 
 ***
