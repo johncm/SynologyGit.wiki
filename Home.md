@@ -127,4 +127,4 @@ Notice it doesn't mention anything about _SSH_ access.
 
 The default permissions of the "homes" share allows members of the same group, in this case "users", the ability to read from other user's "home" directory.  You'll notice that if you try the _git push_ described above, it will fail.
 
-Let's move to the next section and see how, in my opinion, to create a shared Repository.
+Let's move to the next section and see how, in my opinion, to create a [shared Repository](Shared Git Repository).
