@@ -29,11 +29,11 @@ You'll also need and SSH client. Again, no instructions. I'm sure you can find w
 
 ***
 
-Let's start by making a **repository**. I'll be using "**diskstation**" as a server name, so replace it where necessary. From the command line, type:
+Let's start by making a **project** on our server. I'll be using "**diskstation**" as a server name, so replace it where necessary. From the command line, type:
 
     ssh admin@diskstation
 
-Acknowledge the new connection, if needed, and provide a password. This will drop us right into the home directory of the admin user. Go ahead and create a repository there. Simply type:
+Acknowledge the new connection, if needed, and provide a password. This will drop us right into the home directory of the admin user. Go ahead and initialize a new _git_ project there. Simply type:
 
     git init --bare demo.git
 
@@ -50,13 +50,14 @@ If you are successful, the command will return with:
 admin@diskstation's password:  
 warning: You appear to have cloned an empty repository.
 
-Following _git_ best practices, navigate into your new project directory, create a branch, make some modifications and commit them and then merge them back into the local _master_ branch. You might want to start by adding a README and a .gitignore file to the project.
+Following _git_ best practices, navigate into your new project directory, create a branch, make some modifications and commit them and then merge them back into the local _master_ branch. You might want to start by adding a README and/or a .gitignore file to the project.
 
-You're now ready to _push_ those changes to the _master_ branch of the repository on the server. Simply type:
+You're now ready to _push_ those changes in the local _master_ branch to the _master_ branch of the repository on the server. Simply type:
 
+    git checkout master
     git push -u origin master
 
-The name of our remote is origin and the default local branch name is master. The -u tells Git to remember the parameters, so that next time we can simply run **git push** and Git will know what to do.
+The name of our remote is origin and the default local branch name is master. The -u tells _git_ to remember the parameters, so that next time we can simply run **git push** and _git_ will know what to do.
 
 What about all that other stuff we had to specify before? The user name. The server. And where it is supposed to put all my changes? 
 
